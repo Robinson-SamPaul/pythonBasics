@@ -1,0 +1,5 @@
+To know more:
+    Open IDLE, type "help()", and click enter
+    To exit, type "quit" and enter
+
+Python don't have constants, increment/decrement operator, can use keywords as variables
